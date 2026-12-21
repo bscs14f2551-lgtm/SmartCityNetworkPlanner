@@ -1,0 +1,45 @@
+16 28
+City_Hospital H
+Central_Clinic H
+Trauma_Center H
+Sector_A N
+Sector_B N
+Sector_C N
+Sector_D N
+Sector_E N
+Grand_Market N
+Tech_University N
+Bus_Terminal N
+Railway_Station N
+City_Park N
+Civic_Center N
+Industrial_Zone N
+Harbor_Port N
+City_Hospital Sector_A 2.1
+Sector_A Sector_B 2.8
+Sector_B Grand_Market 1.5
+City_Hospital Tech_University 4.0
+Tech_University Grand_Market 2.2
+Tech_University Central_Clinic 1.2
+Central_Clinic Grand_Market 3.0
+Sector_A Tech_University 3.6
+Sector_B Sector_C 1.9
+Sector_C Bus_Terminal 2.5
+Bus_Terminal Railway_Station 1.8
+Railway_Station Civic_Center 2.4
+Civic_Center City_Hospital 3.1
+Sector_D Sector_A 2.0
+Sector_D Civic_Center 1.7
+Sector_D Trauma_Center 3.2
+Trauma_Center Sector_E 2.6
+Sector_E Industrial_Zone 3.5
+Industrial_Zone Harbor_Port 4.1
+Harbor_Port Bus_Terminal 3.8
+City_Park Sector_C 1.4
+City_Park Tech_University 2.7
+Civic_Center Sector_E 2.9
+Central_Clinic Sector_C 2.3
+Grand_Market Bus_Terminal 3.3
+Railway_Station Sector_D 2.2
+Trauma_Center Harbor_Port 5.0
+Sector_B City_Park 1.6
